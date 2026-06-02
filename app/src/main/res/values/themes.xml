@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ProyectoGrupo4_DAMI" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.ProyectoGrupo4_DAMI" parent="Base.Theme.ProyectoGrupo4_DAMI" />
+
+    <style name="Theme.ProyectoGrupo4_DAMI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.ProyectoGrupo4_DAMI</item>
+    </style>
+</resources>

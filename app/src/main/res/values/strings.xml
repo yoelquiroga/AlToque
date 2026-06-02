@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ProyectoGrupo4_DAMI</string>
+    <string name="google_maps_key">YOUR_MAPS_API_KEY</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
+
